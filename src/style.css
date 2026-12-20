@@ -1,0 +1,7 @@
+.temp-metric {
+  background: none;
+  border: none;
+}
+.temp-metric:hover {
+  text-decoration: underline;
+}
